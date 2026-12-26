@@ -1,17 +1,22 @@
-# Univer Sheet 2.5.0
+# Univer Sheet 2.6.0
 
-Spreadsheet and relational-table support for Obsidian, powered by Univer **1.6.1**.
+Spreadsheet and relational-table support for Obsidian, powered by Univer **1.7.0**.
 
 > This release renames the plugin to **Univer Sheet** with the new plugin id `univer-sheet`.
 
-### Univer 1.6.1
+### Univer 1.7.0
 
-- Bases: Gantt views gain planned schedules, progress and predecessor links;
-  many view, hierarchy and selection fixes.
-- Sheets: chart sheets, stacked line charts and error bars; fewer scroll
-  artefacts at certain zoom levels; Office attachments and richer pivot filters.
-- UI: tighter padding in dialogs, sidebars and drawers.
-- The plugin bundle drops from 22.8 MB to about 14 MB.
+- Sheets: Excel copy/paste keeps in-cell line breaks; paste menu restored.
+- Sheets: column auto-fit widths corrected, sorting follows Excel's locale order.
+- Sheets: auto-expanding tables and Justify / Distributed alignment.
+- Sheets: faster formula engine and chunked Worker snapshot sync.
+- Worksheet and range protection covers number formats, filters, data
+  validation, conditional formatting, hyperlinks and drawings.
+
+### Fixed in this release
+
+- Dropdown lists (font picker and friends) no longer render as a column of grey
+  cards caused by Obsidian's global button styling reaching Univer's menu rows.
 
 ### Relational tables (Univer Bases)
 

@@ -443,7 +443,8 @@ button.univer-bg-primary-50 {
   align-items: flex-start !important;
 }
 
-[data-u-comp='base-table-sidebar-new-button'] {
+[data-u-comp='base-table-sidebar-new-button'],
+[data-u-comp='base-table-sidebar-action'] {
   height: 26px !important;
   min-height: 26px !important;
   width: auto !important;
@@ -643,5 +644,36 @@ body.univer-base-active [role='dialog'] button[aria-label^='Close']:hover {
 .univer-popup button.univer-bg-transparent:focus-visible,
 .univer-app button.univer-bg-transparent:focus-visible,
 .univer-base-app button.univer-bg-transparent:focus-visible {
+  background-color: var(--background-modifier-hover) !important;
+}
+
+/* --------------------------------------------------------------------------
+ * Dropdown menu rows in body-level portals
+ *
+ * Univer renders list rows (font list, font size, number format, ...) as
+ * `<button class="univer-appearance-none">` inside a body-level
+ * `[data-slot='dropdown-menu-content']` portal. Obsidian's global
+ * `button:not(.clickable-icon)` rule therefore paints every row as a raised
+ * button: white fill plus an inset ring and a drop shadow. In a long list such
+ * as the font picker this turns into a column of grey cards.
+ *
+ * Flatten the rows and rebuild a plain hover state, like the toolbar buttons.
+ * Scoped to `univer-appearance-none` so colour swatches and other painted
+ * controls keep their own fill.
+ * ----------------------------------------------------------------------- */
+
+body [data-slot='dropdown-menu-content'] button.univer-appearance-none,
+body [data-slot='popover-content'] button.univer-appearance-none,
+body [data-radix-menu-content] button.univer-appearance-none,
+.univer-popup button.univer-appearance-none {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+body [data-slot='dropdown-menu-content'] button.univer-appearance-none:hover:not(:disabled),
+body [data-slot='popover-content'] button.univer-appearance-none:hover:not(:disabled),
+body [data-radix-menu-content] button.univer-appearance-none:hover:not(:disabled),
+.univer-popup button.univer-appearance-none:hover:not(:disabled) {
   background-color: var(--background-modifier-hover) !important;
 }

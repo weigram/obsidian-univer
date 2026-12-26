@@ -9,38 +9,38 @@ importers:
   .:
     dependencies:
       '@univerjs-pro/bases':
-        specifier: 1.6.1
-        version: 1.6.1(react@18.3.1)
+        specifier: 1.7.0
+        version: 1.7.0(react@18.3.1)
       '@univerjs-pro/bases-ui':
-        specifier: 1.6.1
-        version: 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+        specifier: 1.7.0
+        version: 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
       '@univerjs-pro/engine-formula':
-        specifier: 1.6.1
-        version: 1.6.1(react@18.3.1)(rxjs@7.8.2)
+        specifier: 1.7.0
+        version: 1.7.0(react@18.3.1)(rxjs@7.8.2)
       '@univerjs-pro/license':
-        specifier: 1.6.1
-        version: 1.6.1(react@18.3.1)(rxjs@7.8.2)
+        specifier: 1.7.0
+        version: 1.7.0(react@18.3.1)(rxjs@7.8.2)
       '@univerjs/core':
-        specifier: 1.6.1
-        version: 1.6.1(react@18.3.1)(rxjs@7.8.2)
+        specifier: 1.7.0
+        version: 1.7.0(react@18.3.1)(rxjs@7.8.2)
       '@univerjs/design':
-        specifier: 1.6.1
-        version: 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        specifier: 1.7.0
+        version: 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@univerjs/engine-render':
-        specifier: 1.6.1
-        version: 1.6.1(react@18.3.1)(rxjs@7.8.2)
+        specifier: 1.7.0
+        version: 1.7.0(react@18.3.1)(rxjs@7.8.2)
       '@univerjs/preset-sheets-core':
-        specifier: 1.6.1
-        version: 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+        specifier: 1.7.0
+        version: 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
       '@univerjs/presets':
-        specifier: 1.6.1
-        version: 1.6.1(react@18.3.1)(rxjs@7.8.2)
+        specifier: 1.7.0
+        version: 1.7.0(react@18.3.1)(rxjs@7.8.2)
       '@univerjs/sheets':
-        specifier: 1.6.1
-        version: 1.6.1(react@18.3.1)(rxjs@7.8.2)
+        specifier: 1.7.0
+        version: 1.7.0(react@18.3.1)(rxjs@7.8.2)
       '@univerjs/ui':
-        specifier: 1.6.1
-        version: 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+        specifier: 1.7.0
+        version: 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
       react:
         specifier: 18.3.1
         version: 18.3.1
@@ -234,9 +234,6 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@flatten-js/interval-tree@1.1.3':
-    resolution: {integrity: sha512-xhFWUBoHJFF77cJO1D6REjdgJEMRf2Y2Z+eKEPav8evGKcLSnj1ud5pLXQSbGuxF3VSvT1rWhMfVpXEKJLTL+A==}
-
   '@floating-ui/core@1.8.0':
     resolution: {integrity: sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ==}
 
@@ -272,17 +269,7 @@ packages:
     engines: {node: ^22.20 || ^24.12 || >=25}
     cpu: [x64]
     os: [linux]
-
-  '@noble/ed25519@3.1.0':
-    resolution: {integrity: sha512-pfcObRY3CtvwfaG9Mt5XqZdKmAQppl37tHUeuBhDUbiwJBCVY4/A4lbMvb1xKhMDx96AqAqZpMWuBX1HulhX4g==}
-
-  '@noble/hashes@1.8.0':
-    resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
-    engines: {node: ^14.21.3 || >=16}
-
-  '@noble/hashes@2.2.0':
-    resolution: {integrity: sha512-IYqDGiTXab6FniAgnSdZwgWbomxpy9FtYvLKs7wCUs2a8RkITG+DFGO1DM9cr+E3/RgADRpFjrKVaJ1z6sjtEg==}
-    engines: {node: '>= 20.19.0'}
+    libc: [glibc]
 
   '@protobufjs/aspromise@1.1.2':
     resolution: {integrity: sha512-j+gKExEuLmKwvz3OgROXtrJ2UG2x8Ch2YZUxahh+s1F2HZ+wAceUNLkvy6zKCPVRkU++ZWQrdxsUeQXmcg4uoQ==}
@@ -663,66 +650,79 @@ packages:
     resolution: {integrity: sha512-W1vUprf09RWaVWnsFP1vlUkEWJzTZlpObOEAYZXt9Fq0UVAOYEkeGr7wBX7McKqqIQskXdBnpiOMgwPujordgA==}
     cpu: [arm]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-arm-musleabihf@4.65.0':
     resolution: {integrity: sha512-s8QTcZWgrl9haFzEGIqyE5BWyo89pFDGLMBFZ752WYxk8DJwNU/O1X6pZgPw829d9/sm6CCHyrMP3aurt76p1Q==}
     cpu: [arm]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-linux-arm64-gnu@4.65.0':
     resolution: {integrity: sha512-ke1f6dLRzkqveyjjF2fkEwQYZvxHtNNwjegY8nJrwcO0Bdqr8CzFO/pKE0Bns13cx0qz2Ba2Y0Hs3dSwMdnHxA==}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-arm64-musl@4.65.0':
     resolution: {integrity: sha512-926SMeUcy4y18Rz/w2aJiUKOnyAnm6czg72bXkQEaeemsll+Wr0hnsjb2BGRpHvWgwAMYy5ACJCotbvfLCfj0A==}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-linux-loong64-gnu@4.65.0':
     resolution: {integrity: sha512-6T7JNRP1hc4hqF2dUsEoVLOt9K8tmODoCLldtQRYnrddGGQY8Gqe2pM/qMMUo7EMowpP7oa2N95k0/8sYK/ipw==}
     cpu: [loong64]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-loong64-musl@4.65.0':
     resolution: {integrity: sha512-SImGFl1Je5kpyAgOCPONVT7h6ASV8mAUwGRjY7eZvVjPg//PfHOXgI+P241RF/+HqsA4PP3qD527ysWFKNQyhQ==}
     cpu: [loong64]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-linux-ppc64-gnu@4.65.0':
     resolution: {integrity: sha512-XeDTbmPF1Yu5asfXGPrMkWoxTDhgryQbmw5Q1+R582O51VNCk23J6f2pDrsAp5YkneBVBwtExx6ZGOb9D2aQ6A==}
     cpu: [ppc64]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-ppc64-musl@4.65.0':
     resolution: {integrity: sha512-VS55JUI/1nsljmV/jfqNkLZXFw8uMO8nNlfoHmSevNf6fO3neuhyDvx9dv3c/Ytt8r/431SL8Qax1dpYvOMZTg==}
     cpu: [ppc64]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-linux-riscv64-gnu@4.65.0':
     resolution: {integrity: sha512-Vblw84TbX7RS4la1Y4+yQ7aore/oSyaNtFbppuBr5Vs/4LfBeXKq9dIfoExw6zOvRERqd2rRAjnZRaMhH/0x5w==}
     cpu: [riscv64]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-riscv64-musl@4.65.0':
     resolution: {integrity: sha512-7+gHjtONvKgwR9InTKFaLq53f6YzBJkgeMRBENdWTsQr+spahGqQm8HF5aXpq8i4JaRrOqYyv6Zn1WltDTxaZQ==}
     cpu: [riscv64]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-linux-s390x-gnu@4.65.0':
     resolution: {integrity: sha512-KvNDC0J6s4vVHhtJ6KrDXU0Er0au/hmRIBq/+1maCV8TseGupeKizq0bWcrbp2HE1T8xoknvN0Q/KZ/YF0qX3w==}
     cpu: [s390x]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-x64-gnu@4.65.0':
     resolution: {integrity: sha512-GExdD15WPvu/x/drELjVam7vX8EsPgvTMOa/iJL/p/4m/oOqzbb7JXZg8fXR4hlXtg/sF2zyTZ3bR0AEtEMlhQ==}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@rollup/rollup-linux-x64-musl@4.65.0':
     resolution: {integrity: sha512-8sT9PemIZfIMED4Vd4KGoOXVDj5CMSWNcGdbheRUx9TYS03yOWdT2Q0lXPyEyNBB9YTilwewIQKNIBk6Nxi0Kg==}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@rollup/rollup-openbsd-x64@4.65.0':
     resolution: {integrity: sha512-pO6Ehi0jo5yE0R6PltKhJhv9mlIiyzBJk5N5NUF2OF6xtVKI+1bdXxj/rb0jGXy3hck1ELVT0QPY3tzkAm360w==}
@@ -777,140 +777,140 @@ packages:
   '@types/tern@0.23.9':
     resolution: {integrity: sha512-ypzHFE/wBzh+BlH6rrBgS5I/Z7RD21pGhZ2rltb/+ZrVM1awdZwjx7hE5XfuYgHWk9uvV5HLZN3SloevCAp3Bw==}
 
-  '@univerjs-pro/bases-ui@1.6.1':
-    resolution: {integrity: sha512-GomjsjOO8am6KZtG96fE2EQILJG3X4TynyfsOn0dG1cSgPKqWbw4udiFMI+TpUKAz+Z1pU0q3RgsnbXfY06+hA==}
+  '@univerjs-pro/bases-ui@1.7.0':
+    resolution: {integrity: sha512-WmKC1g0ipSXziZk4EzHQl/j6JShBbjaIDpdShHgWubSLbTEoQKPIl95cUfunDm607ZZYf6+PNlW88Ev5qtCiSQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
-  '@univerjs-pro/bases@1.6.1':
-    resolution: {integrity: sha512-6cBTvHo7Q3Ww9q9uro2ancmonY0FLAdPRxU7JuELGHGrZkwd751lUoDYv8nsWX6icHG9YFZpjQ17QLPoducNUQ==}
+  '@univerjs-pro/bases@1.7.0':
+    resolution: {integrity: sha512-iFzazm75jnuyntZPZcy1p5oTx20968cJv0/NhUVeAmHBzHCaWDC8LVcenpZQiVPAEYTmTLaGA1eeQe4vGaCy7A==}
 
-  '@univerjs-pro/engine-formula@1.6.1':
-    resolution: {integrity: sha512-uVQAqLnN8mikjPv8yONxtyreVgoiNFAT6SRSGRYpjDWJsGgSVKYv1vWCqgttLkftkOBdgwjYED4GxS4WLubqAg==}
+  '@univerjs-pro/engine-formula@1.7.0':
+    resolution: {integrity: sha512-JCMq8XTTF0HA4okfgbZCUH7lDd4fhb47Gfmmx0hUuS0AHnmMrWH0FvwI/oCuIlBSmYnQ+OFwMqGGA8JO5N7BdA==}
 
-  '@univerjs-pro/license@1.6.1':
-    resolution: {integrity: sha512-RYUW5ZS52JAphWAhvGuJ1TGOKXe7VYfngnX1MglGV61eWLu6xpGyg5H1PhU5KrzIwwkSOdl9eFGgQavTroxyZA==}
+  '@univerjs-pro/license@1.7.0':
+    resolution: {integrity: sha512-fbCio2+JdXl7A0LLdnWjxwjxboxuJDbFoTzkAmfGT/UZSz/fXCr9zR42Hz+88g2LiaMsZbUTdVAur2Q352kD2g==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
-  '@univerjs-pro/resources@1.6.1':
-    resolution: {integrity: sha512-KEb1KxegpflSxwEBCkOWJQy76wgbh84pPiaax+/HDul8xF4lB58lzh9FF/i2WYJYCqW0VjUEQUN5lwLQLfAGhg==}
+  '@univerjs-pro/resources@1.7.0':
+    resolution: {integrity: sha512-W6ZMixbu5FyulYFts4Fd8HrVc1y12V/S37XnZx5P1ISym7OWyUjrfP+b4EPK3nB7WVXP+kkYrgsYlO3/nsCO/Q==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
-  '@univerjs/core@1.6.1':
-    resolution: {integrity: sha512-Mv/hjRBsPO/ISDYbPS6oB2M2aBNwJRG8vBwdSJ8J5XPBvA4xTY0NQhDIZjFgUSbBAhnNEISLoTEWXGJKKG8pMg==}
+  '@univerjs/core@1.7.0':
+    resolution: {integrity: sha512-4z0f8j0JvYkJdQA0sTGH6+j1Qj05SEoXxikMwzhqWlqBIj9ZzB+sXASc509nL88maSScGbx4OJh1/Vnal0ssUw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
-  '@univerjs/design@1.6.1':
-    resolution: {integrity: sha512-kV/2gLLxVU/fYbyoyVWUqyOARmeYQMzo+Zh1T/jULt4PkNM1rDE3UagJZznwg+2eSSX+AR5hfzDj5Nn6ForsCQ==}
+  '@univerjs/design@1.7.0':
+    resolution: {integrity: sha512-qWFpYlDo0V+DkyyZYbSWkF7lk8LhRxgouV3S0Jg/G+Fn+jXkHZqP17uak59z/eZ7kBBpjrefalAFPYtJ+1zveQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
 
-  '@univerjs/docs-ui@1.6.1':
-    resolution: {integrity: sha512-UOPtjPdy/3YJZbikAoV1EVEds9WKeXGRfFBzDabR7sjjKrDrxcaN+DjTOlHwjwVxxZQnOn84Ap6Y8Iyh7aPzmw==}
+  '@univerjs/docs-ui@1.7.0':
+    resolution: {integrity: sha512-Npo992cjJDUqzR7zhjIo61ZUWmWUuQ0JXCefDlJwS6quvo9F0v30bbxxAcCZvL5G/QzMTFboqk4vWyWEQEK9Pg==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
-  '@univerjs/docs@1.6.1':
-    resolution: {integrity: sha512-4DEnQWChk9QOk1g5A1olZLpTOuzVeb8lDO40RPzw9AL4jSxHG85AKXVB9kzRQ+3nXCjvvi2WdAe88Uo+w6TD7A==}
+  '@univerjs/docs@1.7.0':
+    resolution: {integrity: sha512-2vEM3d+JZGXcMG2Q9ukXcqGTfGyezlybN7JTbfvNJ5rsEnlYbyui61GVLS9GGsNd19TlBNLSNFv5KxM8us2Ezg==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
-  '@univerjs/drawing@1.6.1':
-    resolution: {integrity: sha512-Yem2ljEHeqJyrtI9SR0Nwtd+kDjg/ck7t2ikorlQhNGmFXbY0Wz9s8QGFWjvTvOx7SVVuGxe3b7by4IRyJFC8Q==}
+  '@univerjs/drawing@1.7.0':
+    resolution: {integrity: sha512-5nD84oF8eLT2LU8GXUp7vymlglw48fD2Mwxvah26ygmGmClG4E2FoJ1ASL2CBUb/MKn0io8rGPOw1G5Z32C/ag==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
-  '@univerjs/engine-formula@1.6.1':
-    resolution: {integrity: sha512-5aNRXYNGhngYOF/6g4rVBvCDdBCcx3MsHf9b9E+h80sE069yZUN2ze1zket/EYC7iQ1fi5MOL6xpODqkrxg5Hw==}
+  '@univerjs/engine-formula@1.7.0':
+    resolution: {integrity: sha512-bWNb2IsUi1cITv5DY4jG7dgwOR2XsbigovuT9AfXkGuPS1MkiP4LBgQShGKezFvT67y1bYuiNJ4fh2UwNji1LA==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
-  '@univerjs/engine-render@1.6.1':
-    resolution: {integrity: sha512-vnAJuNzYlKs/c4xLUbLJK7KiKGY4owdb/wQ+xAOV/5Jk+PmiuWq67SM4En2wfwdttNrgggvfJj3z24vdHgNEEg==}
+  '@univerjs/engine-render@1.7.0':
+    resolution: {integrity: sha512-84Apzg6xETZfxJAKISkEDhMTaBfwM00yt1Sf6xGcQGatxVCHs5cPwId3+V5eWpVxQL6gE4flLvUieS8hTP8PAg==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
-  '@univerjs/icons-svg@1.50.0':
-    resolution: {integrity: sha512-3PiGTVNOK82qYgJ+NvUUPJd+vZA7sdfDMyFdA3AckWwa8W18TYj3vg+NfSRCisu0lncABXDOHutWuUaKXETXHw==}
+  '@univerjs/icons-svg@1.53.0':
+    resolution: {integrity: sha512-j4o+P7IaYfvSvQUmVTTmIFZI3zHAeOM+/4HQzfET0J5jfYLmTgGVxGtG7BNoJBAXAmlayypV+tW5kugA+TyKvw==}
 
-  '@univerjs/icons@1.50.0':
-    resolution: {integrity: sha512-U4tzO8UmqpXgsD0q/UwCT1IxPeT8LWNbPxAtD/mzm1XaLMhwfGrVwbGudk86hCiMHxR1B1BGo2RQojbI95Y2jg==}
+  '@univerjs/icons@1.53.0':
+    resolution: {integrity: sha512-XmSn7O+EXW7n2ekE6q6N0WJrd35rwOPH1BZGmHyU+aORX+JJXuJJQgST+9mJdbcAAAO4d1W1lgnOSe/coc4B6w==}
     peerDependencies:
-      react: '*'
-      react-dom: '*'
+      react: ^16.9.0 || ^17 || ^18 || ^19
+      react-dom: ^16.9.0 || ^17 || ^18 || ^19
 
-  '@univerjs/network@1.6.1':
-    resolution: {integrity: sha512-2PxodifMOgdTZ8VX5i/9kvh6MhxfCnUD2y1NxXbiK8yMBoUhjMH1OR7toAa1FZj9U5lOs2jeUvfjV1UqXCKf4A==}
-    peerDependencies:
-      rxjs: '>=7.0.0'
-
-  '@univerjs/preset-sheets-core@1.6.1':
-    resolution: {integrity: sha512-YsCDi/S7lg+LDpv5WU5xKuXf1LUvZL6p7qxC1Lmv1KS/5cqYd+cadDD2SnRsEFdnHGM8uyZ/O2YQbx8M/Qxj0w==}
-    peerDependencies:
-      react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
-      react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
-      rxjs: '>=7.0.0'
-
-  '@univerjs/presets@1.6.1':
-    resolution: {integrity: sha512-bUB6oksxysYDhHldB7UVwUIhnRZTgCO9z6d7Ud1p0abcFLQ8bv4nhIJ8YXJkzwjfdTBssVW+jtdSu3OoOfqnAQ==}
-
-  '@univerjs/protocol@1.6.1':
-    resolution: {integrity: sha512-k81SBntai2GbUwdHb0BQbU8eqg4QMed0yNz/VbnUA1yftFk6R8vi/4k9pQHAUT6hyEvuY7PtkOA5Sb05P2ai3g==}
-
-  '@univerjs/rpc@1.6.1':
-    resolution: {integrity: sha512-ka4mmwQeavp+rKxPhiJeekM0BqDJDzM5saH/p3nue9ZbqoWOEkpj37y0iAIaGNN1GUMZv89ErBh8j1fv/J9+Fw==}
+  '@univerjs/network@1.7.0':
+    resolution: {integrity: sha512-Kcvj7kW3IaIhOh7h6hrx3RZAuiqrQfJJpfum4dY8BTgyXcCYuaJaksFyg2Q2lFtyZ2ObHhGzEVqfuvGFR7hezw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
-  '@univerjs/sheets-formula-ui@1.6.1':
-    resolution: {integrity: sha512-gfO3wKDp+r9Q6ZYYfPCJEba9LLovOWyq/zWcmW0SI6wXS+NxlW2Td8JhVpdf7EpG7Gefsracgapc+vyzqUPz6A==}
+  '@univerjs/preset-sheets-core@1.7.0':
+    resolution: {integrity: sha512-xIsVsjeaLwLml6CjJ3gu+gBo5x3hcEpXmL0+DIo18cAE9AVbHc45/2CXhW5UGULu83ucdALKA43izj93yqOusw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
-  '@univerjs/sheets-formula@1.6.1':
-    resolution: {integrity: sha512-ZOnDMt/adIGBQivCIES7vhHDazhvBHCGMYz04zzR7iJ1u/PwVNNY5ljFMvBSLHL9wf8ALJz7Bu2H5QNiOEyW4A==}
+  '@univerjs/presets@1.7.0':
+    resolution: {integrity: sha512-wKkvyjjxpFB8YdGVruFntcfkzh5GcHW3q6RxEth4jgu/8v0aADEz27Gyud+fyelXHf1dDdJf+rSvwjDfUhYing==}
+
+  '@univerjs/protocol@1.7.0':
+    resolution: {integrity: sha512-xMi2sGwLTuLqpTpMr/V+x46wzxnh/2hHuY3j0I6NhYFgDw2H634ocHyyNKw3AEpsycjVewFICkqcwn7rggBu7A==}
+
+  '@univerjs/rpc@1.7.0':
+    resolution: {integrity: sha512-dZwXK0HFW/qtMdwmuEO6IjLplnIloYEQ9R4RcfDrs8zqqt3KeJT1KR4AkpQyw2IdeKF6xFhr4mUrsUW54mErYw==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
-  '@univerjs/sheets-numfmt-ui@1.6.1':
-    resolution: {integrity: sha512-JHoOp2RkmZYoGLYsjA6K8Cn5WrPAYVRS8ZUpPeks82djwcJgq8zOZBl9KXtiSjPQvU8rG99CTYwSYwVNa3IaMg==}
+  '@univerjs/sheets-formula-ui@1.7.0':
+    resolution: {integrity: sha512-dbKaCd6i1w2VNZDHOlvV623ngs90p94/MUAxojMV2jBrWGzB5wpjnPLKe8K57ZfGATtU8nXdR6YoYq0wRSJUEQ==}
+    peerDependencies:
+      react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
+      react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
+      rxjs: '>=7.0.0'
+
+  '@univerjs/sheets-formula@1.7.0':
+    resolution: {integrity: sha512-rS0XfWje3OAYE5H42pxZzZV2FdVtcl3ABJBXat7mBi81lKaQk4dAIZDkKv+b2GPJTIYxGj/7FMUhh6fLQ8Z3mw==}
+    peerDependencies:
+      rxjs: '>=7.0.0'
+
+  '@univerjs/sheets-numfmt-ui@1.7.0':
+    resolution: {integrity: sha512-740Akcf5HyASKIsWE2Df7glYVdkyj1fBJ66InZo2VYjcnU0pWtlMkCV4IaAPHufOU/AKRu9O6j6+iN9nPkz2/g==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
-  '@univerjs/sheets-numfmt@1.6.1':
-    resolution: {integrity: sha512-QDn8H/Cx6Tc0i7rYBgGBXmHwnnWuGnWYQmVGtCn+n/nPldO9SIZ9RLlTLD3k/SaSMEoeV70whFmmB6dQTW+bPg==}
+  '@univerjs/sheets-numfmt@1.7.0':
+    resolution: {integrity: sha512-jANr9gWDbXstHhq2p9tfBa9ggPa1cf4ynpXV0sMyJVuyM9Xv+erRLKkP8X9p3UN0+/0bGL7CLiF9XHlCOZJVyQ==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
-  '@univerjs/sheets-ui@1.6.1':
-    resolution: {integrity: sha512-IdgvscerUuG13bt29+kvLMFFn1XZ8TgpL0Uxr2k90MxTEv0cDwem7DL+KDSX1KNMLHjy9kRYCuwMVZKoG/+zgQ==}
+  '@univerjs/sheets-ui@1.7.0':
+    resolution: {integrity: sha512-nYKvGrWhqmtqmPgsmZxVfbGPR/R/mNzFC7w1bvNQHgk3O7IgNbtxG9rDIjzCZNsd2Cg07vJBCuESqh8uPDL6mw==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       rxjs: '>=7.0.0'
 
-  '@univerjs/sheets@1.6.1':
-    resolution: {integrity: sha512-cEmVfguM5m2vn/5o9sTXJOflq9dBys9HjEPoMEKcgVQttFzjEtWKGlFIB1rZoOu+w5haUs3Y7RkQerWZywShgA==}
+  '@univerjs/sheets@1.7.0':
+    resolution: {integrity: sha512-a2JKZEyGx8VVjsk6Di+gKfo5v1NCoXWrkbsOJuqDqwIM0UXlJgIL9aUqFpQC//MXvln8ug9WaY96ielMN3rweA==}
     peerDependencies:
       rxjs: '>=7.0.0'
 
-  '@univerjs/telemetry@1.6.1':
-    resolution: {integrity: sha512-vOPWhAiXRtK7HJEZ7LP88agsaS4xgczntcpmILZCvA52zW3aWsrsydQm/Xck1aBXlvlU4GGAfKMEYKaZLlvjVQ==}
+  '@univerjs/telemetry@1.7.0':
+    resolution: {integrity: sha512-EN1yGJT2uv750EoHItutAr5IIHFjjnVlsq8rmdcg2wa6zgd1h3JunWlBttn7nJ4h5VTMtNX4fGfY73aZ2b3E5Q==}
 
-  '@univerjs/themes@1.6.1':
-    resolution: {integrity: sha512-zWbrBoRzXiHzlComrksoCAX3+QV5oq/IfR9FTMY7YYj7uwUEXQtx3IPPUPFC4PGZ55fDEykXs93F+3YfvhdL9Q==}
+  '@univerjs/themes@1.7.0':
+    resolution: {integrity: sha512-ZOy8B4HAoFA3plNgmCsxbbEfAxe9+31tkVbzq1+GlxR5AwrnqP/jmsZPg8YURnEF5/fcWOpadIDAGWCPz3yc0w==}
 
-  '@univerjs/ui@1.6.1':
-    resolution: {integrity: sha512-MJPBHd0kyVLl/71vvkg6Kzj5EOJZQhm/P67ZOqcNcTZySYXdMxU/8pgtRPBCFejilA7K4N5gdVyJeNfkfzoVCQ==}
+  '@univerjs/ui@1.7.0':
+    resolution: {integrity: sha512-HxH++Vb7HbfhYb7E2SlMRyCGovhFX3uBURltJ1qWl4Ie1aWnb2tvEtcaV5UmtqYEtJ6ePZ3h1Oj5MfWer7OrNQ==}
     peerDependencies:
       react: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
       react-dom: ^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
@@ -936,9 +936,6 @@ packages:
     resolution: {integrity: sha512-ik3ZgC9dY/lYVVM++OISsaYDeg1tb0VtP5uL3ouh1koGOaUMDPpbFIei4JkFimWUFPn90sbMNMXQAIVOlnYKJA==}
     engines: {node: '>=10'}
 
-  async-lock@1.4.1:
-    resolution: {integrity: sha512-Az2ZTpuytrtqENulXwO3GGv1Bztugx6TT37NIo7imr/Qo0gsYiGtSdBa2B6fsXhTpVZDNfu1Qn3pk531e3q+nQ==}
-
   class-variance-authority@0.7.1:
     resolution: {integrity: sha512-Ka+9Trutv7G8M6WT6SeiRWz792K5qEqIGEGzXKhAE6xOWAY6pPH8U+9IY3oCMv6kqTmLsv7Xh/2w2RigkePMsg==}
 
@@ -949,12 +946,6 @@ packages:
   clsx@2.1.1:
     resolution: {integrity: sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==}
     engines: {node: '>=6'}
-
-  cmdk@1.1.1:
-    resolution: {integrity: sha512-Vsv7kFaXm+ptHDMZ7izaRsP70GgrW9NBNGswt9OZaVBLlE0SNpDq8eu/VGXyF9r7M0azK3Wy7OlYXsuyYLFzHg==}
-    peerDependencies:
-      react: ^18 || ^19 || ^19.0.0-rc
-      react-dom: ^18 || ^19 || ^19.0.0-rc
 
   collapse-white-space@2.1.0:
     resolution: {integrity: sha512-loKTxY1zCOuG4j9f6EPnuyyYkf58RnhhWTvRoZEokgB+WbdXehfjFviyOVYkqzEWz1Q5kRiZdBYS5SwxbQYwzw==}
@@ -989,9 +980,6 @@ packages:
   escalade@3.2.0:
     resolution: {integrity: sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==}
     engines: {node: '>=6'}
-
-  fast-diff@1.3.0:
-    resolution: {integrity: sha512-VxPP4NqbUjj6MaAOafWeUn2cXWLcCtljklUtZf0Ind4XQ+QPtmA0b18zZy0jIQx+ExRVCR/ZQpBmik5lXshNsw==}
 
   fdir@6.5.0:
     resolution: {integrity: sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==}
@@ -1079,12 +1067,6 @@ packages:
     resolution: {integrity: sha512-dYDWdjSl5RNb7SgPxGQcRU+GtvP7s2fpkrY0r432PcOIaZ0/rBcxEZnQN67iJhFuQiVw754JDoPruPCNdGsbjg==}
     engines: {node: '>=12.0.0'}
 
-  quickselect@3.0.0:
-    resolution: {integrity: sha512-XdjUArbK4Bm5fLLvlm5KpTFOiOThgfWWI4axAZDWg4E/0mKdZyI9tNEfds27qCi1ze/vwTR16kvmmGhRra3c2g==}
-
-  rbush@4.0.1:
-    resolution: {integrity: sha512-IP0UpfeWQujYC8Jg162rMNc01Rf0gWMMAb2Uxus/Q0qOFw4lCcq6ZnQEZwUoJqWyUGJ9th7JjwI4yIWo+uvoAQ==}
-
   react-dom@18.3.1:
     resolution: {integrity: sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/ylbKIbpe7TpGxfJ+9kv6BLkLBXIjjspbgbnIBNqlI23tRnTWT0snUIw==}
     peerDependencies:
@@ -1138,16 +1120,6 @@ packages:
 
   scheduler@0.23.2:
     resolution: {integrity: sha512-UOShsPwz7NrMUqhR6t0hWjFduvOzbtv7toDH1/hIrfRNIDBnnBWd0CwJTGvTpngVlmwGCdP9/Zl/tVrDqcuYzQ==}
-
-  sonner@2.0.8:
-    resolution: {integrity: sha512-UM/ByIoFra8yzV75n1o0Puu0bw5U/9UNnDacrJNspekBewIfsQ3D6ez1nvlWpt7aTsO6rujQtifBpycwIivqlg==}
-    peerDependencies:
-      '@types/react': ^18.0.0 || ^19.0.0
-      react: ^18.0.0 || ^19.0.0 || ^19.0.0-rc
-      react-dom: ^18.0.0 || ^19.0.0 || ^19.0.0-rc
-    peerDependenciesMeta:
-      '@types/react':
-        optional: true
 
   source-map-js@1.2.2:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
@@ -1355,8 +1327,6 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@flatten-js/interval-tree@1.1.3': {}
-
   '@floating-ui/core@1.8.0':
     dependencies:
       '@floating-ui/utils': 0.2.12
@@ -1392,12 +1362,6 @@ snapshots:
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
-
-  '@noble/ed25519@3.1.0': {}
-
-  '@noble/hashes@1.8.0': {}
-
-  '@noble/hashes@2.2.0': {}
 
   '@protobufjs/aspromise@1.1.2': {}
 
@@ -1836,19 +1800,19 @@ snapshots:
     dependencies:
       '@types/estree': 1.0.9
 
-  '@univerjs-pro/bases-ui@1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs-pro/bases-ui@1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs-pro/bases': 1.6.1(react@18.3.1)
-      '@univerjs-pro/license': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs-pro/resources': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/design': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-render': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/icons': 1.50.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/icons-svg': 1.50.0
-      '@univerjs/protocol': 1.6.1
-      '@univerjs/ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs-pro/bases': 1.7.0(react@18.3.1)
+      '@univerjs-pro/license': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs-pro/resources': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/design': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/engine-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-render': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/icons': 1.53.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/icons-svg': 1.53.0
+      '@univerjs/protocol': 1.7.0
+      '@univerjs/ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       rxjs: 7.8.2
@@ -1856,65 +1820,56 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
 
-  '@univerjs-pro/bases@1.6.1(react@18.3.1)':
+  '@univerjs-pro/bases@1.7.0(react@18.3.1)':
     dependencies:
-      '@univerjs-pro/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs-pro/license': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/protocol': 1.6.1
-      '@univerjs/rpc': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs-pro/license': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/protocol': 1.7.0
+      '@univerjs/rpc': 1.7.0(react@18.3.1)(rxjs@7.8.2)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs-pro/engine-formula@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs-pro/engine-formula@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs-pro/license': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/rpc': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
     transitivePeerDependencies:
       - react
       - rxjs
 
-  '@univerjs-pro/license@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs-pro/license@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@noble/ed25519': 3.1.0
-      '@noble/hashes': 2.2.0
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-render': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-render': 1.7.0(react@18.3.1)(rxjs@7.8.2)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs-pro/resources@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs-pro/resources@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs-pro/license': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/drawing': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/network': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/protocol': 1.6.1
+      '@univerjs-pro/license': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/drawing': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/network': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/protocol': 1.7.0
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs/core@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/core@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/protocol': 1.6.1
-      '@univerjs/themes': 1.6.1
+      '@univerjs/protocol': 1.7.0
+      '@univerjs/themes': 1.7.0
       '@wendellhu/redi': 1.1.3(react@18.3.1)
-      async-lock: 1.4.1
-      fast-diff: 1.3.0
       kdbush: 4.1.0
       lodash-es: 4.18.1
       ot-json1: 1.0.2
-      rbush: 4.0.1
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs/design@1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@univerjs/design@1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@radix-ui/react-dialog': 1.3.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@radix-ui/react-direction': 1.2.0(@types/react@18.3.31)(react@18.3.1)
@@ -1923,26 +1878,24 @@ snapshots:
       '@radix-ui/react-popover': 1.3.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@radix-ui/react-separator': 1.2.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@radix-ui/react-slot': 1.5.0(@types/react@18.3.31)(react@18.3.1)
-      '@univerjs/icons': 1.50.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/icons': 1.53.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       class-variance-authority: 0.7.1
-      cmdk: 1.1.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
-      sonner: 2.0.8(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
     transitivePeerDependencies:
       - '@types/react'
       - '@types/react-dom'
 
-  '@univerjs/docs-ui@1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/docs-ui@1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/design': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/docs': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/drawing': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-render': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/icons': 1.50.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/protocol': 1.6.1
-      '@univerjs/ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/design': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/docs': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/drawing': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-render': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/icons': 1.53.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/protocol': 1.7.0
+      '@univerjs/ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
       react: 18.3.1
       rxjs: 7.8.2
     transitivePeerDependencies:
@@ -1950,75 +1903,72 @@ snapshots:
       - '@types/react-dom'
       - react-dom
 
-  '@univerjs/docs@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/docs@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-render': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/protocol': 1.6.1
-      '@univerjs/rpc': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-render': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/protocol': 1.7.0
+      '@univerjs/rpc': 1.7.0(react@18.3.1)(rxjs@7.8.2)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs/drawing@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/drawing@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@noble/hashes': 1.8.0
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs/engine-formula@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/engine-formula@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@flatten-js/interval-tree': 1.1.3
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/rpc': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/rpc': 1.7.0(react@18.3.1)(rxjs@7.8.2)
       decimal.js: 10.6.0
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs/engine-render@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/engine-render@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
       '@floating-ui/dom': 1.8.0
-      '@floating-ui/utils': 0.2.12
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/icons-svg': 1.50.0
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/icons-svg': 1.53.0
       franc-min: 6.2.0
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs/icons-svg@1.50.0': {}
+  '@univerjs/icons-svg@1.53.0': {}
 
-  '@univerjs/icons@1.50.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@univerjs/icons@1.53.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@univerjs/network@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/network@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs/preset-sheets-core@1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/preset-sheets-core@1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/design': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/docs': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/docs-ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-render': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/network': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/rpc': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets-formula-ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets-numfmt': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets-numfmt-ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets-ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/design': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/docs': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/docs-ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-render': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/network': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/rpc': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets-formula-ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets-numfmt': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets-numfmt-ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets-ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       rxjs: 7.8.2
@@ -2026,45 +1976,45 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
 
-  '@univerjs/presets@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/presets@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/drawing': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-render': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/network': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/protocol': 1.6.1
-      '@univerjs/rpc': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/telemetry': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/themes': 1.6.1
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/drawing': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-render': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/network': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/protocol': 1.7.0
+      '@univerjs/rpc': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/telemetry': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/themes': 1.7.0
     transitivePeerDependencies:
       - react
       - rxjs
 
-  '@univerjs/protocol@1.6.1':
+  '@univerjs/protocol@1.7.0':
     dependencies:
       '@grpc/grpc-js': 1.14.6
 
-  '@univerjs/rpc@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/rpc@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs/sheets-formula-ui@1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/sheets-formula-ui@1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/design': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/docs': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/docs-ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-render': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/icons': 1.50.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/sheets': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets-ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/design': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/docs': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/docs-ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-render': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/icons': 1.53.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/sheets': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets-ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       rxjs: 7.8.2
@@ -2072,28 +2022,28 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
 
-  '@univerjs/sheets-formula@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/sheets-formula@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/docs': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/rpc': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/docs': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/rpc': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets': 1.7.0(react@18.3.1)(rxjs@7.8.2)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs/sheets-numfmt-ui@1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/sheets-numfmt-ui@1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/design': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-render': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/icons': 1.50.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/sheets': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets-numfmt': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets-ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/design': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/engine-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-render': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/icons': 1.53.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/sheets': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets-numfmt': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets-ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
       react: 18.3.1
       rxjs: 7.8.2
     transitivePeerDependencies:
@@ -2101,28 +2051,28 @@ snapshots:
       - '@types/react-dom'
       - react-dom
 
-  '@univerjs/sheets-numfmt@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/sheets-numfmt@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/sheets': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/sheets': 1.7.0(react@18.3.1)(rxjs@7.8.2)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs/sheets-ui@1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/sheets-ui@1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/design': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/docs': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/docs-ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-render': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/icons': 1.50.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/protocol': 1.6.1
-      '@univerjs/sheets': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/telemetry': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/ui': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/design': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/docs': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/docs-ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-render': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/icons': 1.53.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/protocol': 1.7.0
+      '@univerjs/sheets': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/telemetry': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/ui': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)
       react: 18.3.1
       rxjs: 7.8.2
     transitivePeerDependencies:
@@ -2130,33 +2080,33 @@ snapshots:
       - '@types/react-dom'
       - react-dom
 
-  '@univerjs/sheets@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/sheets@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-formula': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/engine-render': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/protocol': 1.6.1
-      '@univerjs/rpc': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-formula': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/engine-render': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/protocol': 1.7.0
+      '@univerjs/rpc': 1.7.0(react@18.3.1)(rxjs@7.8.2)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - react
 
-  '@univerjs/telemetry@1.6.1(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/telemetry@1.7.0(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
     transitivePeerDependencies:
       - react
       - rxjs
 
-  '@univerjs/themes@1.6.1': {}
+  '@univerjs/themes@1.7.0': {}
 
-  '@univerjs/ui@1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
+  '@univerjs/ui@1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@univerjs/core': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/design': 1.6.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/engine-render': 1.6.1(react@18.3.1)(rxjs@7.8.2)
-      '@univerjs/icons': 1.50.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@univerjs/protocol': 1.6.1
+      '@univerjs/core': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/design': 1.7.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/engine-render': 1.7.0(react@18.3.1)(rxjs@7.8.2)
+      '@univerjs/icons': 1.53.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@univerjs/protocol': 1.7.0
       '@wendellhu/redi': 1.1.3(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -2179,8 +2129,6 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  async-lock@1.4.1: {}
-
   class-variance-authority@0.7.1:
     dependencies:
       clsx: 2.1.1
@@ -2192,18 +2140,6 @@ snapshots:
       wrap-ansi: 7.0.0
 
   clsx@2.1.1: {}
-
-  cmdk@1.1.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
-    dependencies:
-      '@radix-ui/react-compose-refs': 1.1.5(@types/react@18.3.31)(react@18.3.1)
-      '@radix-ui/react-dialog': 1.3.1(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@radix-ui/react-id': 1.1.4(@types/react@18.3.31)(react@18.3.1)
-      '@radix-ui/react-primitive': 2.2.0(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      react: 18.3.1
-      react-dom: 18.3.1(react@18.3.1)
-    transitivePeerDependencies:
-      - '@types/react'
-      - '@types/react-dom'
 
   collapse-white-space@2.1.0: {}
 
@@ -2253,8 +2189,6 @@ snapshots:
       '@esbuild/win32-x64': 0.28.2
 
   escalade@3.2.0: {}
-
-  fast-diff@1.3.0: {}
 
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
@@ -2331,12 +2265,6 @@ snapshots:
       '@protobufjs/utf8': 1.1.2
       '@types/node': 22.20.5
       long: 5.3.2
-
-  quickselect@3.0.0: {}
-
-  rbush@4.0.1:
-    dependencies:
-      quickselect: 3.0.0
 
   react-dom@18.3.1(react@18.3.1):
     dependencies:
@@ -2416,13 +2344,6 @@ snapshots:
   scheduler@0.23.2:
     dependencies:
       loose-envify: 1.4.0
-
-  sonner@2.0.8(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
-    dependencies:
-      react: 18.3.1
-      react-dom: 18.3.1(react@18.3.1)
-    optionalDependencies:
-      '@types/react': 18.3.31
 
   source-map-js@1.2.2: {}
 

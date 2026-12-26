@@ -1,3 +1,24 @@
+# 2.6.0
+
+### Changed
+
+* Upgrade Univer from 1.6.1 to 1.7.0 (all `@univerjs/*` and `@univerjs-pro/*` packages)
+
+### Improved
+
+* Sheets: Excel copy/paste keeps in-cell line breaks (1.6.2)
+* Sheets: paste menu restored, column auto-fit widths corrected, sorting follows locale collation
+* Sheets: auto-expanding tables, Justify / Distributed alignment (1.7.0)
+* Sheets: faster formula engine and chunked Worker snapshot sync (1.7.0)
+* Worksheet and range protection now covers number formats, filters, data validation, conditional formatting, hyperlinks and drawings
+
+### Fixed
+
+* Font and other dropdown lists rendered as a column of grey cards: Univer rows are
+  `<button>` elements inside a body-level portal, so Obsidian's global button rule
+  painted each row. Rows are flat again with a plain hover state.
+* Bases sidebar action button selector updated for the renamed component
+
 # 2.5.0
 
 ### Changed
